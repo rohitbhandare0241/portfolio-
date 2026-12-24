@@ -15,7 +15,7 @@ export const PROFILE = {
   workLocationNote: 'Sangli & Pune, Maharashtra, India',
   email: 'rohitbhandare4321@gmail.com',
   phone: '+91 9156889827',
-  resumeUrl: '/assets/resume/Rohit_Bhandare_Resume.pdf',
+  resumeUrl: '/assets/resume/Rohit_Bhandare_Resume_.pdf,
   profileImage: '/assets/images/rohit-profile.jpg',
   github: 'https://github.com/rohitbhandare0241',
   linkedin: 'https://www.linkedin.com/in/rohit-bhandare/',
