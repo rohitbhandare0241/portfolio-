@@ -11,7 +11,7 @@ export const PROFILE = {
   secondaryRole: 'Aspiring Data Scientist',
   tagline:
     'Turning raw operational and business data into clear, decision-ready insights using Python, SQL, Power BI, and Excel.',
-  location: 'Sangli, Maharashtra, India',
+  location: 'Pune, Maharashtra, India',
   workLocationNote: 'Sangli & Pune, Maharashtra, India',
   email: 'rohitbhandare4321@gmail.com',
   phone: '+91 9156889827',
