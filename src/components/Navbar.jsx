@@ -93,7 +93,7 @@ export default function Navbar() {
         <div className="flex items-center gap-2.5">
           <a
             href={PROFILE.resumeUrl}
-            download="Rohit_Bhandare_Resume.pdf"
+            download="d:\resume\Rohit_Bhandare_Resume.pdf"
             className="hidden sm:inline-flex items-center gap-2 rounded-lg border border-electric-400/35 bg-electric-500/10 px-3.5 py-2 text-xs font-semibold text-electric-400 transition-all duration-200 hover:border-electric-400 hover:bg-electric-500/20 hover:text-white"
           >
             <Download className="h-3.5 w-3.5" />
